@@ -11,12 +11,13 @@ PI
 ======
 1.	National Natural Science Foundation of China, 52608635, 01/2027–12/2029
 1.	Fuzhou University, XRC-26012, 12/2025–11/2027
+1.	Fuzhou University, 2027T048, 11/2026–10/2027
 1.	China Scholarship Council, 202206260174, 04/2023–03/2024
 1.	Shanghai Municipal Education Commission, 201710247118, 01/2017–01/2018
 
 Co-PI
 ======
-1.	National Natural Science Foundation of China, 52678544, 01/2027–12/2030
+1.	National Natural Science Foundation of China, 52678544, 01/2027–12/2030, ranked 2nd
 
 Researcher
 ======

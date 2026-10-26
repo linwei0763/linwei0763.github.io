@@ -16,6 +16,7 @@ Presentations
 1.	Refined perception and management of ring-wise deformation for segmental linings using 3D deep learning and BIM, Eighth International Symposium on Life-Cycle Civil Engineering (IALCCE 2023), Milan, 04/07/2023
 1.	The digital twin of shield tunnels for structural analysis, hyperTunnel, online, 05/05/2023
 1.	The digital twin of shield tunnels for structural analysis, Mott MacDonald, online, 27/04/2023
+1.	盾构隧道点云驱动精细化结构状态感知方法及应用, 第一届全国防灾减灾工程青年学术会议, Suzhou, 13/08/2026
 1.	点云驱动隧道变形及渗漏智能感知方法与应用, 交通基础设施关键技术全国论坛暨第七届ICRE会议, Beijing, 23/05/2026
 1.	盾构隧道点云精细化变形感知方法及应用, 第四届山区土木工程学术论坛暨第八届土木工程赣江学术论坛, Nanchang, 17/05/2026
 1.	领域知识引导的盾构隧道点云深度学习网络设计与应用, 第八届国际地下空间学术大会, Zhuhai, 12/04/2026
