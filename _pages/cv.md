@@ -14,7 +14,7 @@ Education
 * Tongji University, PhD in Engineering, 03/2021–09/2025  
   Supervisor: Prof. Xiongyao Xie
 * University of Cambridge, PhD in Engineering (visiting), 04/2023–03/2024  
-  Supervisor: Dr. Brian Sheil
+  Supervisor: Prof. Brian Sheil
 * Tongji University, Master of Engineering, 09/2019–02/2021  
   Supervisor: Prof. Xiongyao Xie
 * Tongji University, Bachelor of Engineering, 09/2015–07/2019
@@ -36,6 +36,7 @@ Honors & Awards
 1.	China Scholarship Council Scholarship, 07/2022
 1.	Engineering Construction Science and Technology Progress Award, Second Prize, 12/2021
 1.	‘Zhangjiang Guoxin’an Cup’ BIM Modelling Competition, Third Prize, 09/2021
+1.	Shanghai Civil Engineering Co., Ltd. of CREC Science and Technology Progress Award, Second Prize, 03/2021
 1.	Tongji Excellent Student, 01/2021
 1.	Shanghai Outstanding Graduate, 05/2019
 1.	Tongji Excellent Student, 01/2019
