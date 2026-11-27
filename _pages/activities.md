@@ -40,6 +40,7 @@ Journal Reviews
 1.	International Journal of Digital Earth
 1.	Tunnelling and Underground Space Technology
 1.	Underground Space
+1.	Frontiers in Earth Science
 1.	Scientific Reports
 
 Grant Reviews
