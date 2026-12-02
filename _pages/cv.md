@@ -30,8 +30,9 @@ Experience
 
 Honors & Awards
 ======
+1.	China Highway Construction Association Science and Technology Progress Award, Second Prize, 12/2026
 1.	Tunnel Engineering Branch of the China Highway & Transportation Society Recommended Academic Paper 2026, 07/2026
-1.	TUST Best Paper Awards 2024, 01/2026
+1.	Tunnelling and Underground Space Technology incorporating Trenchless Technology Research Best Paper Award 2024, 01/2026
 1.	GeoShanghai Prize for Service Award, 05/2024
 1.	China Scholarship Council Scholarship, 07/2022
 1.	Engineering Construction Science and Technology Progress Award, Second Prize, 12/2021
