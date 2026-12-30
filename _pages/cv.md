@@ -15,7 +15,8 @@ Education
   Supervisor: Prof. Xiongyao Xie, Prof. Pan Li
 * University of Cambridge, PhD in Engineering (visiting), 04/2023–03/2024  
   Supervisor: Prof. Brian Sheil
-* Tongji University, Bachelor of Engineering, 09/2015–07/2019
+* Tongji University, Bachelor of Engineering, 09/2015–07/2019  
+  Supervisor: Prof. Xiongyao Xie
 * Putian No. 1 Middle School of Fujian Province, 09/2012–06/2015
 
 Experience
