@@ -11,17 +11,17 @@ redirect_from:
 
 Education
 ======
-* Tongji University, PhD in Engineering, 03/2021–09/2025  
-  Supervisor: Prof. Xiongyao Xie
+* Tongji University, PhD in Engineering, 09/2019–09/2025  
+  Supervisor: Prof. Xiongyao Xie, Prof. Pan Li
 * University of Cambridge, PhD in Engineering (visiting), 04/2023–03/2024  
   Supervisor: Prof. Brian Sheil
-* Tongji University, Master of Engineering, 09/2019–02/2021  
-  Supervisor: Prof. Xiongyao Xie
 * Tongji University, Bachelor of Engineering, 09/2015–07/2019
 * Putian No. 1 Middle School of Fujian Province, 09/2012–06/2015
 
 Experience
 ======
+* Postdoctoral Researcher, Hohai University, 12/2026–Present  
+  Supervisor: Prof. Gangqiang Kong
 * Associate Professor, Fuzhou University, 09/2025–Present
 * Laboratory Demonstrator, University of Cambridge, 10/2023–03/2024
 * Research Intern, Zhejiang Scientific Research Institute of Transport, 08/2022
@@ -35,7 +35,7 @@ Honors & Awards
 1.	Tunnelling and Underground Space Technology incorporating Trenchless Technology Research Best Paper Award 2024, 01/2026
 1.	GeoShanghai Prize for Service Award, 05/2024
 1.	China Scholarship Council Scholarship, 07/2022
-1.	Engineering Construction Science and Technology Progress Award, Second Prize, 12/2021
+1.	China Association of Construction Enterprise Management Engineering Construction Science and Technology Progress Award, Second Prize, 12/2021
 1.	‘Zhangjiang Guoxin’an Cup’ BIM Modelling Competition, Third Prize, 09/2021
 1.	Shanghai Civil Engineering Co., Ltd. of CREC Science and Technology Progress Award, Second Prize, 03/2021
 1.	Tongji Excellent Student, 01/2021
